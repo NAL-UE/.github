@@ -1,4 +1,4 @@
-# Neural Agent Ledger (NAL-DIGITAL)
+# Neural Agent Labs (NAL-DIGITAL)
 
 > **Open-Core Unreal Engine 5.9 World Simulation, AI-Native Authoring & Modular Gameplay Ecosystem**
 
